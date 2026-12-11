@@ -12,8 +12,8 @@ Kho lưu trữ mã nguồn bài tập thực hành và đồ án môn **Cấu tr
   - `Chuong 1`: Các bài tập từ `Bai1.cpp` đến `Bai4.cpp`
   - `Chuong 2`: Các bài tập từ `Bai5.cpp` đến `Bai9.cpp`
   - `Chuong 3`: Các bài tập từ `Bai10.cpp` đến `Bai12.cpp`
-- `PHẦN 2/`
-  - `Phan 2/Phan2_PhuDoanItNhat.cpp`: Cài đặt giải thuật cho bài toán Phủ đoạn ít nhất
+- `PHẦN 2`
+  - `Phan 2 PhuDoanItNhat.cpp`: Cài đặt giải thuật cho bài toán Phủ đoạn ít nhất
   - `Goi_10_Ma_Nguon_Test_CPP.zip`: Bộ mã nguồn và dữ liệu kiểm thử
 
 ## Môi trường & Hướng dẫn chạy
