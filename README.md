@@ -8,7 +8,7 @@ Kho lưu trữ mã nguồn bài tập thực hành và đồ án môn **Cấu tr
 3. **Lâm Quốc Khánh** – `255748020110271`
 
 ## Cấu trúc thư mục
-- `CODE PHẦN 1 LÝ THUYẾT CƠ SỞ/`
+- `CODE PHẦN 1 LÝ THUYẾT CƠ SỞ`
   - `Chuong 1`: Các bài tập từ `Bai1.cpp` đến `Bai4.cpp`
   - `Chuong 2`: Các bài tập từ `Bai5.cpp` đến `Bai9.cpp`
   - `Chuong 3`: Các bài tập từ `Bai10.cpp` đến `Bai12.cpp`
