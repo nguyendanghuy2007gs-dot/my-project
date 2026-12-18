@@ -14,7 +14,7 @@ Kho lưu trữ mã nguồn bài tập thực hành và đồ án môn **Cấu tr
   - `Chương 3`: Các bài tập từ `Bai10.cpp` đến `Bai12.cpp`
 - `PHẦN 2`
   - `Phan 2 PhuDoanItNhat.cpp`: Cài đặt giải thuật cho bài toán Phủ đoạn ít nhất
-  - `Goi_10_Ma_Nguon_Test_CPP.zip`: Bộ mã nguồn và dữ liệu kiểm thử
+  - `10 Bộ Test CPP.zip`: Bộ mã nguồn và dữ liệu kiểm thử
 
 ## Môi trường & Hướng dẫn chạy
 - **Ngôn ngữ:** C++ (chuẩn C++11 trở lên)
